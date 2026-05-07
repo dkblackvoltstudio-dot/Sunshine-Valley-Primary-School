@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Baloo 2", cursive;
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-school-yellow: #FFD93D;
+  --color-school-teal: #4ECDC4;
+  --color-school-coral: #FF6B6B;
+  --color-school-mint: #95E1D3;
+  --color-school-lavender: #C3AED6;
+  --color-school-cream: #FFFCF7;
+  
+  /* Legacy aliases for existing components to prevent breakage while transitioning */
+  --color-primary-rose: #FF6B6B;
+  --color-primary-orange: #FFD93D;
+  --color-primary-teal: #4ECDC4;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-school-cream text-slate-800 antialiased font-sans overflow-x-hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+.school-card-shadow {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+}
+
+.bubble {
+  @apply absolute rounded-full blur-xl opacity-20 pointer-events-none;
+}
